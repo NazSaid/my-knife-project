@@ -1,0 +1,30 @@
+.header{
+  &__top{
+
+    background-color: $black; 
+    padding: 25px 0;
+  }
+  &__top-wrap{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__navbar{
+    display: flex;
+    align-items: center;
+    gap:  60px;
+  }
+  &__nav-item{
+    color: $white;
+  }
+  &__account{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+  &__acc-link{
+    font-weight: 600;
+font-size: 18px;
+color: #fff;
+  }
+}

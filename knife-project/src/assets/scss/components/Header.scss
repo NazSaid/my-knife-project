@@ -1,30 +1,97 @@
-.header{
-  &__top{
+.header {
+  &__top {
 
-    background-color: $black; 
+    background-color: $black;
     padding: 25px 0;
   }
-  &__top-wrap{
+
+  &__top-wrap {
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
-  &__navbar{
+
+  &__navbar {
     display: flex;
     align-items: center;
-    gap:  60px;
+    gap: 60px;
   }
-  &__nav-item{
+
+  &__nav-item {
     color: $white;
+    &:hover{
+      color: $yellow;
+    }
   }
-  &__account{
+
+  &__account {
     display: flex;
     gap: 15px;
     align-items: center;
   }
-  &__acc-link{
+
+  &__acc-link {
     font-weight: 600;
-font-size: 18px;
-color: #fff;
+    font-size: 18px;
+    color: #fff;
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+  }
+
+  &__bottom-container {
+    background: #ecf1f2;
+  }
+
+  &__search {
+    display: flex;
+    align-items: center;
+    width: 320px;
+  }
+
+  &__search-icon {
+    padding: 14px;
+    border-radius: 3px 0 0 3px;
+    background: rgba(7, 7, 7, 0.05);
+  }
+
+  &__search-input {
+    height: 40px;
+    border: none;
+    background: rgba(7, 7, 7, 0.05);
+    width: 280px;
+    outline: none;
+  }
+
+  &__location {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__location-link {
+    font-weight: 600;
+    font-size: 18px;
+    color: $black;
+  }
+
+  &__order {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  &__location-link-orange {
+    font-weight: 700;
+    font-size: 18px;
+    color: #e8aa31;
+  }
+  &__buttons{
+    display: flex;
+    gap: 30px;
   }
 }

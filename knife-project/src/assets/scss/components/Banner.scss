@@ -1,0 +1,40 @@
+.banner {
+    &__catalog {
+        width: 100%;
+        background-color: $black;
+    }
+
+    &__catalog-hidden {
+        position: absolute;
+        transform: translateY(-10000%);
+
+    }
+
+    &__catalog__wrap {
+        display: flex;
+        padding: 24px 0;
+        justify-content: space-between;
+    }
+
+    &__catalog__wrap-item-text {
+        font-weight: 500;
+        font-size: 18px;
+        color: $white;
+        position: relative;
+        
+        &:focus{
+            color: $yellow;
+            span{
+            width: 100%;
+            height: 2px;
+            position: absolute;
+            border-radius: 10px;
+            background-color: $yellow;
+            bottom: 0;
+            box-shadow: 0 4px 20px 0 rgba(232, 170, 49, 0.3);
+            transform: translate(-99%, 1050%);
+        }
+        }
+    }
+
+}

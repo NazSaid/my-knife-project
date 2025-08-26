@@ -1,0 +1,70 @@
+.catalog {
+    padding: 100px 0;
+
+    &__wrap {
+        width: 100%;
+    }
+
+    &__cards {
+        flex-wrap: wrap;
+        display: flex;
+        gap: 28px;
+    }
+
+    &__cards-item {
+        width: calc(400px - 30px);
+        height: 250px;
+        padding: 30px;
+        display: flex;
+        overflow: hidden;
+        box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.15);
+        &:hover{
+            box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.15);
+        }
+    }
+
+    &__cards-items-title {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 142%;
+        color: #000;
+        margin-bottom: 10px;
+    }
+
+    &__cards-item-border {
+        border: 2px solid $yellow;
+        width: 68px;
+        margin-bottom: 25px;
+    }
+    &__cards-item-texts{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+
+    }
+    &__cards-texts__circle{
+        width: 5px;
+        height: 5px;
+        background-color: $yellow;
+        border-radius: 50%;
+    }
+    &__cards-item-group{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    &__cards-item-right{
+        width: 30%;
+        position: relative;
+    }
+    &__cards-item-right-img{
+        width: 280%;
+        height: 150%;
+        position: absolute;
+        bottom: -50px;
+        left: -30px;
+        transform: rotate(-20deg);
+
+    }
+
+}

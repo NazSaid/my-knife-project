@@ -1,0 +1,112 @@
+.bests {
+    padding: 120px 0 130px 0;
+
+    &__heading {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 60px;
+    }
+
+    &__heading-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__cards {
+        flex-wrap: wrap;
+        display: flex;
+        gap: 30px;
+    }
+
+    &__cards-item {
+        width: 375px;
+        height: 600px;
+        box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+        background: #fefefe;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__cards-item__img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    &__cards-item__title {
+        display: flex;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 170%;
+        color: $black;
+    }
+
+    &__cards-item-size {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__cards-item__text {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 212%;
+        color: $light-grey;
+    }
+
+    &__cards-item__review {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+    }
+
+    &__cards-item-border {
+        width: 100%;
+        border: 1px solid rgba(20, 20, 20, 0.5);
+        height: 1px;
+        margin-bottom: 20px;
+    }
+
+    &__cards-item__price {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+    }
+
+    &__cards-item-price__numb {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 170%;
+        color: $black;
+    }
+
+    &__cards-item__price-right {
+        display: flex;
+        gap: 15px;
+    }
+
+    &__cards-item__button {
+        display: flex;
+        gap: 15px;
+        width: 100%;
+        box-shadow: 0 4px 20px 0 rgba(232, 170, 49, 0.43);
+        background: $yellow;
+        height: 50px;
+        border-radius: 3px;
+        justify-content: center;
+        align-items: center;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 256%;
+        color: $white;
+    }
+     
+}
+
+.swiper-pagination-bullet-active{
+    background-color: yellow;
+}
+

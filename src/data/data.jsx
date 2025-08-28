@@ -104,4 +104,78 @@ export const BestsCards = [
         rewiev:'12 отзывов',
         price:'2 719 р.',
     },
+    {
+        id:5,
+        img:'/images/fox-knife.png',
+        title:'Нож Лиса',
+        size:'95х18',
+        condition:'Орех, Алюминий',
+        rewiev:'12 отзывов',
+        price:'2 719 р.',
+    },
+    {
+        id:6,
+        img:'/images/fox-knife.png',
+        title:'Нож Лиса',
+        size:'95х18',
+        condition:'Орех, Алюминий',
+        rewiev:'12 отзывов',
+        price:'2 719 р.',
+    },
+]
+
+
+export const BannerCatalogItems = [
+    {
+        id:1,
+        title:'Каталог-ножей',
+        text_1:'Производство ножей',
+    },
+    {
+        id:2,
+        title:'Клинковое оружие',
+        text_1:'Производство ножей',
+    },
+    {
+        id:3,
+        title:'Сувенирные изделия',
+        text_1:'Сувенирные изделия',
+    },
+    {
+        id:4,
+        title:'Фонари ARMYTEK',
+         text_1:'Ножи по маркам стали',
+    },
+    {
+        id:5,
+        title:'Сопуствующие товары',
+         text_1:'Сопуствуещие товары',
+    },
+]
+
+export const ArticlesCards = [
+    {
+        id:1,
+        img:'/images/article_1.png',
+        title:'Все о ножах: как правильно выбрать',
+        date:'24.07.2019',
+    },
+    {
+        id:2,
+        img:'/images/article_2.png',
+        title:'Как правильно выбрать фонарь',
+        date:'24.07.2019',
+    },
+    {
+        id:3,
+        img:'/images/article_3.png',
+        title:'Кухонные ножи для хозяек',
+        date:'24.07.2019',
+    },
+    {
+        id:4,
+        img:'/images/article_4.png',
+        title:'Кухонные ножи для хозяек',
+        date:'24.07.2019',
+    },
 ]

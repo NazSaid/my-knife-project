@@ -6,13 +6,43 @@
 
     &__catalog-hidden {
         position: absolute;
-        transform: translateY(-10000%);
-        &.active{
+        transform: translateY(-200%);
+        justify-content: space-between;
+        width: 100%;
+        z-index: 9999;
+        top: 249px;
+        left: 0;
+        background-color: $black-fully;
+        transition: all 0.3s ease-in-out;
+        
+        &.active {
             transform: translateY(0);
         }
     }
 
+    &__catalog-wrap-item {
+        width: 100%;
+    }
+
+    &__header-item-border {
+        border: 1px solid $grey;
+        height: 1px;
+        width: 100%;
+    }
+
+    &__catalog-hidden-header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        padding: 24px 0;
+    }
+
+    &__catalog-hidden-header__item {
+        color: $white;
+    }
+
     &__catalog__wrap {
+        width: 100%;
         display: flex;
         padding: 24px 0;
         justify-content: space-between;
@@ -39,10 +69,11 @@
             }
         }
     }
-    &__wrap{
 
+    &__wrap {
         background-image: url(/public/images/banner-bg.png);
     }
+
     &__wrapper {
         display: flex;
         width: 100%;
@@ -71,17 +102,14 @@
         flex-direction: column;
         width: 60%;
         height: 100%;
-        z-index: 1000;
-        // justify-content: center;
         margin-top: 50px;
     }
 
     &__bg-opac {
         background-color: rgba($color: #000000, $alpha: 0.6);
         position: absolute;
-        bottom: 0;
-        top: 0;
         width: 100%;
+        z-index: -9999;
         height: 100%;
     }
 
@@ -153,19 +181,53 @@
         align-items: center;
         justify-content: space-between;
     }
-    &-bottom-item__text{
+
+    &-bottom-item__text {
         color: $white;
     }
-    &-bottom__item{
+
+    &-bottom__item {
         display: flex;
         flex-direction: column;
         align-items: center;
         text-align: center;
         gap: 20px;
     }
-    &-bottom__img{
+
+    &-bottom__img {
         width: 80px;
         height: 80px;
     }
 
+    &__catalog-hidden-main {
+        display: flex;
+        justify-content: space-between;
+        margin: 30px 0;
+        gap: 30px;
+    }
+
+    &__catalog-hidden-menu__item {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    &__catalog-hidden-item__text {
+        font-weight: 500;
+        font-size: 16px;
+        color: $white;
+    }
+
+    &__catalog-hidden__all {
+        padding: 30px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__catalog-hidden-all__item {
+        font-weight: 500;
+        font-size: 16px;
+        color: $yellow;
+    }
 }

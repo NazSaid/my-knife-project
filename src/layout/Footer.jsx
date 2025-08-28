@@ -2,9 +2,13 @@
 
 function Footer() {
   return (
-    <div>
-      
-    </div>
+    <footer className="footer">
+      <div className="container">
+        <div className="footer__wrap">
+
+        </div>
+      </div>
+    </footer>
   )
 }
 

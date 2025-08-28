@@ -2,10 +2,16 @@
 @import "./scss/global/_variables.scss";
 
 
-// components
+// components - Home
 
-@import "./scss/components/Header.scss";
 @import "./scss/components/banner.scss";
 @import './scss/components/catalog.scss';
 @import './scss/components/Bests.scss';
 @import './scss/components/News.scss';
+@import './scss/components/articles.scss';
+@import './scss/components/Others.scss';
+
+// layout
+
+@import "./scss/layout-components/Header.scss";
+@import './scss/layout-components/Footer.scss';

@@ -23,7 +23,7 @@ function Bests() {
         <div className="bests__cards">
 
             <Swiper
-        slidesPerView={3}
+        slidesPerView={4}
         spaceBetween={30}
         loop={true}
         pagination={{

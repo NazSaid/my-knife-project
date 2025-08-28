@@ -9,23 +9,25 @@
   /* Center slide text vertically */
   width: 100%;
   height: 100%;
-  
+
 }
+
 .swiper-pagination-bullet-active {
-    opacity: var(--swiper-pagination-bullet-opacity, 1);
-    background: #e8aa31;
-    width: 15px;
-    height: 5px;
-    border-radius: 3px;
-
-}
-.swiper-pagination-bullet{
+  opacity: var(--swiper-pagination-bullet-opacity, 1);
+  background: #e8aa31;
   width: 15px;
-    height: 5px;
-    border-radius: 3px;
-}
-.swiper-slide img {
-
-  display: block;
+  height: 5px;
+  border-radius: 3px;
 
 }
+.swiper-wrapper{
+  width: 100%;
+}
+
+.swiper-pagination-bullet {
+  width: 15px;
+  height: 5px;
+  border-radius: 3px;
+}
+
+.swiper-slide img {}

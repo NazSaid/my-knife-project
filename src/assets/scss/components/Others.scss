@@ -1,0 +1,62 @@
+.others {
+    &__wrap {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        gap: 50px;
+    }
+
+    &__card-1 {
+        padding: 40px 0 30px 30px;
+        width: 50%;
+        height: 290px;
+        box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.15);
+        background: $white;
+        position: relative;
+        overflow: hidden;
+    }
+
+    &__right__img {
+        width: 388px;
+        height: 388px;
+        position: absolute;
+        right: -20px;
+        bottom: -100px;
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 142%;
+        color: $black-fully;
+    }
+
+    &__border {
+        border: 2px solid #e8aa31;
+        width: 68px;
+        height: 0px;
+        margin-top: 15px;
+    }
+
+    &__text {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 150%;
+        color: $black-fully;
+        width: 265px;
+        margin-top: 35px;
+    }
+
+    &__button {
+        box-shadow: 0 4px 20px 0 rgba(232, 170, 49, 0.43);
+        background: $yellow;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 256%;
+        color: $white;
+        border-radius: 3px;
+        width: 316px;
+        height: 50px;
+        margin-top: 48px;
+    }
+}
